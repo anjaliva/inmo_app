@@ -1,0 +1,48 @@
+:root {
+    /* Dark Theme Palette (Based on Reference) */
+    --dark-primary: #FE6FC1;   /* Hot Pink */
+    --dark-bg: #1A182E;        /* Deep Navy/Black */
+    --dark-surface: #26233B;   /* Dark Purple/Navy */
+    --dark-accent: #511D46;    /* Dark Plum */
+    --dark-sidebar: #301B38;   /* Dark Sidebar */
+    --dark-text: #FFFFFF;
+    --dark-text-secondary: #B0B0C0;
+
+    /* Light Theme Palette (Based on Reference) */
+    --light-primary: #FE6FC1;  /* Keep Primary */
+    --light-bg: #FFFFFF;
+    --light-surface: #F5F5F7;
+    --light-accent: #E0E0E0;
+    --light-sidebar: #F0F0F5;
+    --light-text: #1A182E;
+    --light-text-secondary: #505060;
+
+    /* Shared Tokens */
+    --radius-lg: 24px;
+    --radius-md: 16px;
+    --radius-sm: 8px;
+    --shadow: 0 10px 30px rgba(0,0,0,0.1);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --glass: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme {
+    --bg: var(--dark-bg);
+    --surface: var(--dark-surface);
+    --primary: var(--dark-primary);
+    --text: var(--dark-text);
+    --text-muted: var(--dark-text-secondary);
+    --sidebar-bg: var(--dark-sidebar);
+    --card-bg: rgba(38, 35, 59, 0.8);
+}
+
+.light-theme {
+    --bg: var(--light-bg);
+    --surface: var(--light-surface);
+    --primary: var(--light-primary);
+    --text: var(--light-text);
+    --text-muted: var(--light-text-secondary);
+    --sidebar-bg: var(--light-sidebar);
+    --card-bg: rgba(245, 245, 247, 0.8);
+}
